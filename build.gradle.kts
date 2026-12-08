@@ -7,6 +7,18 @@ val modules = listOf(
     "twofa-service",
 )
 
+tasks.register("classes") {
+    group = "build"
+    description = "Assembles main classes across all modules."
+    dependsOn(modules.map { gradle.includedBuild(it).task(":classes") })
+}
+
+tasks.register("testClasses") {
+    group = "verification"
+    description = "Assembles test classes across all modules."
+    dependsOn(modules.map { gradle.includedBuild(it).task(":testClasses") })
+}
+
 tasks.register("test") {
     group = "verification"
     description = "Runs tests across all modules."
