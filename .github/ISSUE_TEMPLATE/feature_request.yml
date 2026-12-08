@@ -1,0 +1,38 @@
+name: Feature Request
+description: Suggest a new feature or enhancement for Pay-eft
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Motivation
+      description: What problem does this solve, or why would this improvement be useful?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the behavior, API, event, or architecture change you have in mind.
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: Target Service / Area
+      multiple: true
+      options:
+        - gateway-service
+        - customer-service
+        - consent-service
+        - twofa-service
+        - transaction-service
+        - common-events
+        - docker / infrastructure
+        - docs / CI
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any alternative approaches or workarounds you considered.

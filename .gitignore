@@ -1,7 +1,21 @@
 .idea
+*.iml
+.vscode/
 CLAUDE.md
+.codex/
+.mcp.json
 
 # Gradle build output (build-logic, common-events, and any module)
 build/
 .gradle/
 .kotlin/
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & OS files
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
